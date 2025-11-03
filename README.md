@@ -95,18 +95,18 @@ By following this series, you can expect to gain a broad understanding of LLM co
 
 ### 📚 Projects Index
 
-| Project                     | Repo           | Status              | Highlights                                                   |
-| --------------------------- | -------------- | ------------------- | ------------------------------------------------------------ |
-| Basic RAG system            | <link-to-repo> | Planned/In progress | File Processing, Embeddings, Vector DB, Retrieval Evaluation |
-| RAG++                       | <link-to-repo> | Planned             | Reranking, chunking, structured outputs                      |
-| Agents 101                  | <link-to-repo> | Planned             | Tool use, planning loop, error handling                      |
-| Multi-agent workflows       | <link-to-repo> | Planned             | Orchestration, routing                                       |
-| Evaluation harness          | <link-to-repo> | Planned             | Prompt tests, datasets, regression                           |
-| LLM Metrics & Observability | <link-to-repo> | Planned             | Traces, metrics, dashboards, alerts                          |
-| Evaluation & Safety         | <link-to-repo> | Planned             | Benchmarks, red-teaming, guardrails                          |
-| Ethics & Responsible AI     | <link-to-repo> | Planned             | Bias, data handling, usage policies                          |
-| Infrastructure & LLMOps     | <link-to-repo> | Planned             | Containers, CI/CD, envs, secrets                             |
-| Production Observability    | <link-to-repo> | Planned             | Logging, tracing, monitoring in prod                         |
+| Project                     | Repo                                                 | Status      | Highlights                                                                |
+| --------------------------- | ---------------------------------------------------- | ----------- | ------------------------------------------------------------------------- |
+| Basic RAG system            | [RAG_SYS_RB](https://github.com/DiegoEDG/rag_sys_rb) | ✅ Complete | File processing, optional LLM cleaning, embeddings, FAISS, retrieval + QA |
+| RAG++                       | TBA                                                  | Future      | Reranking, advanced chunking, structured outputs                          |
+| Agents 101                  | TBA                                                  | Future      | Tool use, planning loop, error handling                                   |
+| Multi-agent workflows       | TBA                                                  | Future      | Orchestration, routing                                                    |
+| Evaluation harness          | TBA                                                  | Future      | Prompt tests, datasets, regression, retrieval metrics                     |
+| LLM Metrics & Observability | TBA                                                  | Future      | Traces, metrics, dashboards, alerts                                       |
+| Evaluation & Safety         | TBA                                                  | Future      | Benchmarks, red-teaming, guardrails                                       |
+| Ethics & Responsible AI     | TBA                                                  | Future      | Bias, data handling, usage policies                                       |
+| Infrastructure & LLMOps     | TBA                                                  | Future      | Containers, CI/CD, envs, secrets                                          |
+| Production Observability    | TBA                                                  | Future      | Logging, tracing, monitoring in prod                                      |
 
 ---
 
