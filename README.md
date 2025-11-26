@@ -97,8 +97,7 @@ By following this series, you can expect to gain a broad understanding of LLM co
 
 | Project                     | Repo                                                 | Status      | Highlights                                                                |
 | --------------------------- | ---------------------------------------------------- | ----------- | ------------------------------------------------------------------------- |
-| Basic RAG system            | [RAG_SYS_RB](https://github.com/DiegoEDG/rag_sys_rb) | ✅ Complete | File processing, optional LLM cleaning, embeddings, FAISS, retrieval + QA |
-| RAG++                       | TBA                                                  | Future      | Reranking, advanced chunking, structured outputs                          |
+| Basic RAG system            | [RAG_SYS_RB](https://github.com/DiegoEDG/rag_sys_rb) | ✅ Complete | File processing, optional LLM cleaning, embeddings, FAISS, retrieval, reranking + QA |
 | Agents 101                  | TBA                                                  | Future      | Tool use, planning loop, error handling                                   |
 | Multi-agent workflows       | TBA                                                  | Future      | Orchestration, routing                                                    |
 | Evaluation harness          | TBA                                                  | Future      | Prompt tests, datasets, regression, retrieval metrics                     |
